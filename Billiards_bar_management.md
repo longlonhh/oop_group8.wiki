@@ -13,14 +13,23 @@ Giúp nhân viên có thể quản lý quán một cách dễ dàng chỉ bằng
 5.Quản lý doanh thu
 ### UML Dự Án
 ### 1.1 UML Component Diagram
+
 ![image](https://github.com/user-attachments/assets/3005e9d8-153a-49f4-bb65-4f357a3e250e)
+
 ### 1.2 UML Sequence Diagram 
 ### 1.2.1
+
 ![image](https://github.com/user-attachments/assets/9d9bc768-d1cb-41b9-a1a4-b073df632412)
+
 ### 1.2.2
+
 ![image](https://github.com/user-attachments/assets/acbd8165-a8de-4dec-a8f9-39ef65603355)
+
 ### 1.2.3
+
 ![image](https://github.com/user-attachments/assets/86d7893c-1cd9-47a6-a45b-8684113445a4)
+
+### Giao diện đầu tiên của dự án.
 
 
 
