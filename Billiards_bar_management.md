@@ -31,7 +31,7 @@ Giúp nhân viên có thể quản lý quán một cách dễ dàng chỉ bằng
 
 ### Giao diện đầu tiên của dự án.
 
-![image](https://github.com/user-attachments/assets/faa8cb48-7d84-40be-b9dc-1f56225b10e7)
+![image](https://github.com/user-attachments/assets/e3341510-db54-452a-b428-14ceecb348a0)
 
 
 
