@@ -15,14 +15,6 @@ Giúp nhân viên có thể quản lý quán một cách dễ dàng chỉ bằng
 
 ![image](https://github.com/user-attachments/assets/9d9bc768-d1cb-41b9-a1a4-b073df632412)
 
-### 1.2.2
-
-![image](https://github.com/user-attachments/assets/acbd8165-a8de-4dec-a8f9-39ef65603355)
-
-### 1.2.3
-
-![image](https://github.com/user-attachments/assets/86d7893c-1cd9-47a6-a45b-8684113445a4)
-
 ### Giao diện đầu tiên của dự án.
 
 ![image](https://github.com/user-attachments/assets/b68804fa-d2cd-4461-bb9c-87cdc8e52aa1)
